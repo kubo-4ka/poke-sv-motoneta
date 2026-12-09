@@ -3,6 +3,7 @@
   "short_name": "SV元ネタ推測図鑑",
   "description": "スカーレット・バイオレットの名前の元ネタを推測してまとめた、個人作成の非公式クイズ図鑑",
   "lang": "ja",
+  "id": "/poke-sv-motoneta/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
