@@ -1,5 +1,5 @@
 // Offline support. Bump VERSION whenever app files change so installed apps pick up the update.
-const VERSION = 'pmz-v20';
+const VERSION = 'pmz-v21';
 const APP_FILES = [
   './',
   'index.html',
